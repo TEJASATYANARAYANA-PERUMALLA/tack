@@ -152,7 +152,7 @@ export function evaluateProviderPaymentFlow(
       requiresPartnerApproval: chosen.requiresApproval,
       reason: chosen.requiresApproval
         ? `${chosen.name} is not connected and requires authorized partner approval before live booking or payment collection.`
-        : `${chosen.name} API credentials are not configured on the server. Payment collection is disabled to prevent unfulfilled charges.`,
+        : `${chosen.name}${/\bAPI$/i.test(chosen.name) ? '' : ' API'} credentials are not configured on the server. Payment collection is disabled to prevent unfulfilled charges.`,
       handoffNotice: category === 'Train'
         ? 'IRCTC TIES is enquiry-only. Complete official train ticket bookings directly on IRCTC or an authorized partner.'
         : 'You can save this booking draft and complete payment once an authorized provider is connected or via an official provider handoff link.',

@@ -452,7 +452,7 @@ export function CheckoutPage() {
           </div>
         )}
 
-        {quoteExpired && !isPaid && (
+        {capability.paymentFlow === 'merchant_collect' && quoteExpired && !isPaid && (
           <div className="bg-rose-50 border border-rose-200 rounded-xl p-4 flex flex-wrap items-center justify-between gap-3">
             <div className="flex items-center gap-2 text-sm text-rose-900">
               <Clock className="w-4 h-4" />

@@ -3,6 +3,7 @@
   "appId": "1:74400193561:web:31292658d20130a2d2de88",
   "apiKey": "AIzaSyDcMOy4RySL_YlpXDZoZsekWzGvCgsWdlc",
   "authDomain": "pacific-spark-73zd3.firebaseapp.com",
+  "firestoreDatabaseId": "ai-studio-tripmateai-8e7da8b6-a143-4e4b-893f-7b96ba34524d",
   "storageBucket": "pacific-spark-73zd3.firebasestorage.app",
   "messagingSenderId": "74400193561",
   "measurementId": "",

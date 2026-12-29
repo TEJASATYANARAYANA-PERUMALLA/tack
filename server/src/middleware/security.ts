@@ -30,39 +30,71 @@ export function extraSecurityHeaders(_req: Request, res: Response, next: NextFun
   next();
 }
 
-export const corsMiddleware = cors({
-  origin: (origin, callback) => {
-    if (!origin) {
-      callback(null, true);
-      return;
-    }
-    const normalized = origin.toLowerCase();
-    const isLocal =
-      normalized.startsWith('http://localhost:') ||
-      normalized.startsWith('http://127.0.0.1:');
-    const isAppUrl = env.appUrl && normalized === env.appUrl.toLowerCase();
-    const isAllowlisted = env.allowedOrigins.includes(normalized);
-    const isAiStudioPreview =
-      (!env.isProduction && normalized.endsWith('.run.app')) ||
-      normalized.endsWith('.aistudio.google.com');
+function extractHostFromHeader(raw: string | string[] | undefined): string {
+  const value = Array.isArray(raw) ? raw[0] : raw;
+  if (!value) return '';
+  return value.split(',')[0].trim().toLowerCase();
+}
 
-    if (isLocal || isAppUrl || isAllowlisted || isAiStudioPreview) {
-      callback(null, true);
-      return;
+export function isRequestOriginAllowed(origin: string | undefined, req: Request): boolean {
+  if (!origin) return true;
+  const normalized = origin.trim().replace(/\/+$/, '').toLowerCase();
+  if (
+    normalized.startsWith('http://localhost:') ||
+    normalized.startsWith('http://127.0.0.1:') ||
+    normalized.startsWith('https://localhost:')
+  ) {
+    return true;
+  }
+
+  // Always permit same-origin requests on deployed Cloud Run / custom domains
+  try {
+    const originUrl = new URL(normalized);
+    const reqHost =
+      extractHostFromHeader(req.headers['x-forwarded-host']) ||
+      extractHostFromHeader(req.headers.host);
+    if (reqHost && originUrl.host.toLowerCase() === reqHost) {
+      return true;
     }
-    void recordSecurityEvent({
-      eventType: 'AUTHZ_DENIED',
-      severity: 'WARN',
-      routePath: '/cors',
-      outcome: 'blocked',
-      metadata: { reason: 'disallowed_origin' },
-    });
-    callback(new Error('Origin not permitted by CORS policy'));
-  },
-  credentials: true,
-  methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
-  allowedHeaders: ['Content-Type', 'Authorization', 'Idempotency-Key', 'X-Requested-With'],
-});
+  } catch {
+    return false;
+  }
+
+  const normalizedAppUrl = env.appUrl ? env.appUrl.trim().replace(/\/+$/, '').toLowerCase() : '';
+  if (normalizedAppUrl && normalized === normalizedAppUrl) return true;
+  if (env.allowedOrigins.some((o) => o.replace(/\/+$/, '') === normalized)) return true;
+
+  if (
+    (!env.isProduction && normalized.endsWith('.run.app')) ||
+    normalized.endsWith('.aistudio.google.com')
+  ) {
+    return true;
+  }
+
+  return false;
+}
+
+export function corsMiddleware(req: Request, res: Response, next: NextFunction): void {
+  cors({
+    origin: (origin, callback) => {
+      if (isRequestOriginAllowed(origin, req)) {
+        callback(null, true);
+        return;
+      }
+      void recordSecurityEvent({
+        eventType: 'AUTHZ_DENIED',
+        severity: 'WARN',
+        routePath: '/cors',
+        outcome: 'blocked',
+        metadata: { reason: 'disallowed_origin' },
+      });
+      callback(new Error('Origin not permitted by CORS policy'));
+    },
+    credentials: true,
+    methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
+    allowedHeaders: ['Content-Type', 'Authorization', 'Idempotency-Key', 'X-Requested-With'],
+  })(req, res, next);
+}
 
 function rateLimitHandler(label: string, retryAfterSeconds = 60) {
   return (req: Request, res: Response) => {

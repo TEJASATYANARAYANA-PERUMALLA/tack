@@ -181,15 +181,29 @@ export function consumeVoiceTicket(ticket: string): VoiceTicket | null {
   return entry;
 }
 
-function isOriginAllowed(originHeader: string | undefined): boolean {
+function isOriginAllowed(originHeader: string | undefined, req?: IncomingMessage): boolean {
   if (!originHeader) return true;
-  const normalized = originHeader.toLowerCase();
+  const normalized = originHeader.trim().replace(/\/+$/, '').toLowerCase();
+  if (req) {
+    try {
+      const originUrl = new URL(normalized);
+      const rawFwd = req.headers['x-forwarded-host'];
+      const fwdHost = (Array.isArray(rawFwd) ? rawFwd[0] : rawFwd)?.split(',')[0]?.trim().toLowerCase();
+      const reqHost = fwdHost || req.headers.host?.toLowerCase() || '';
+      if (reqHost && originUrl.host.toLowerCase() === reqHost) {
+        return true;
+      }
+    } catch {
+      return false;
+    }
+  }
+  const normalizedAppUrl = env.appUrl ? env.appUrl.trim().replace(/\/+$/, '').toLowerCase() : '';
   return (
     normalized.startsWith('http://localhost:') ||
     normalized.startsWith('http://127.0.0.1:') ||
     normalized.startsWith('https://localhost:') ||
-    (Boolean(env.appUrl) && normalized === env.appUrl.toLowerCase()) ||
-    env.allowedOrigins.includes(normalized) ||
+    (Boolean(normalizedAppUrl) && normalized === normalizedAppUrl) ||
+    env.allowedOrigins.some((o) => o.replace(/\/+$/, '') === normalized) ||
     normalized.endsWith('.run.app') ||
     normalized.endsWith('.aistudio.google.com')
   );
@@ -381,7 +395,7 @@ export function attachVoiceWebSocketServer(server: import('node:http').Server): 
       if (url.pathname !== '/api/voice/live') {
         return; // Leave other upgrade paths (e.g. Vite HMR) alone
       }
-      if (!isOriginAllowed(req.headers.origin)) {
+      if (!isOriginAllowed(req.headers.origin, req)) {
         socket.write('HTTP/1.1 403 Forbidden\r\n\r\n');
         socket.destroy();
         return;

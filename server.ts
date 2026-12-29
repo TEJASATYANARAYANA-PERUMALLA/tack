@@ -26,7 +26,6 @@ async function startServer() {
 
   app.use(securityHeaders);
   app.use(extraSecurityHeaders);
-  app.use(corsMiddleware);
   app.use(requestTimeoutMiddleware(30000));
 
   // Preserve raw body for HMAC-verified webhooks
@@ -41,8 +40,8 @@ async function startServer() {
     })
   );
 
-  // API Routes
-  app.use('/api', generalApiLimiter, sanitizedApiLogger, apiRouter);
+  // API Routes (CORS scoped to API only so HTML, JS/CSS modules, and images never fail with 403)
+  app.use('/api', corsMiddleware, generalApiLimiter, sanitizedApiLogger, apiRouter);
 
   // Unknown API route returns JSON 404
   app.use('/api', (_req: Request, res: Response) => {
@@ -51,8 +50,25 @@ async function startServer() {
 
   if (env.isProduction) {
     const distDir = path.resolve(__dirname, 'dist');
-    app.use(express.static(distDir));
-    app.get('*', (_req, res) => {
+    app.use(
+      '/assets',
+      express.static(path.join(distDir, 'assets'), {
+        maxAge: '1y',
+        immutable: true,
+        fallthrough: true,
+      })
+    );
+    app.use(
+      express.static(distDir, {
+        index: false,
+      })
+    );
+    // Never fall back missing JS/CSS/image assets to index.html (prevents MIME mismatch white screens)
+    app.use(['/assets', '/src/assets'], (_req: Request, res: Response) => {
+      res.status(404).send('Asset not found');
+    });
+    app.get('*', (_req: Request, res: Response) => {
+      res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
       res.sendFile(path.join(distDir, 'index.html'));
     });
   } else {
