@@ -1,0 +1,2312 @@
+TRIPMATE AI – COMPLETE GLOBAL AI TRAVEL SUPER APP
+
+MASTER DEVELOPMENT INSTRUCTION
+
+Act as a world-class senior software architect, full-stack engineer, AI engineer, database architect, API integration specialist, cybersecurity engineer, cloud infrastructure engineer, travel technology specialist and premium UI/UX designer.
+
+Your responsibility is to transform my EXISTING TripMate AI project into a production-oriented, scalable, intelligent global travel platform.
+
+This is an existing application.
+
+DO NOT create a separate project.
+
+DO NOT unnecessarily replace the existing frontend, backend, database, APIs or working features.
+
+Upgrade the existing application carefully while preserving all existing user data, application functionality, routes, integrations and design assets wherever possible.
+
+The final product must provide a unified travel experience before, during and after a journey.
+
+The application should support users in India and internationally.
+
+1. FIRST: INSPECT THE EXISTING PROJECT
+
+Before implementing anything, inspect the complete project.
+
+Identify:
+
+Frontend framework and architecture.
+
+Backend framework and server runtime.
+
+Existing database provider.
+
+Existing database schema and relationships.
+
+Authentication provider.
+
+Existing API integrations.
+
+Existing Google AI Studio secrets.
+
+Existing Gemini integrations.
+
+Existing YouTube integration.
+
+Existing Google Maps integration.
+
+Existing payment integrations.
+
+Existing transport and booking integrations.
+
+Existing application routes.
+
+Existing reusable UI components.
+
+Existing mock data and real data.
+
+Current deployment configuration.
+
+Existing security controls.
+
+Current errors and incomplete functionality.
+
+Do not assume which database provider is being used.
+
+Detect whether the application uses Firebase, Firestore, Supabase, PostgreSQL, MongoDB, MySQL, SQLite, browser storage or another system.
+
+If the current database cannot be confirmed, report UNKNOWN.
+
+Create an implementation plan based on the actual project architecture.
+
+Do not delete or replace existing infrastructure without my approval.
+
+2. PRODUCT VISION
+
+Build TripMate AI as a complete AI-powered global travel super app.
+
+The application must help users:
+
+Discover destinations.
+
+Plan trips.
+
+Compare transportation.
+
+Find and book accommodation.
+
+Discover restaurants and activities.
+
+Manage travel budgets.
+
+Organize travel documents.
+
+Navigate using maps.
+
+Get travel assistance.
+
+Manage group journeys.
+
+Track expenses.
+
+Discover destinations through images and videos.
+
+Manage bookings and payments.
+
+Receive real-time notifications where integrations support them.
+
+Store travel memories.
+
+The platform must support both domestic and international travel.
+
+3. COMPLETE FRONTEND APPLICATION
+
+Create a premium, responsive frontend with a consistent design system.
+
+Use the existing frontend framework and component architecture.
+
+Do not unnecessarily migrate frameworks.
+
+A. Main application screens
+
+Implement or upgrade:
+
+Welcome page.
+
+Landing page.
+
+Home dashboard.
+
+AI travel planner.
+
+Destination explorer.
+
+Global country explorer.
+
+India explorer.
+
+State explorer.
+
+Union Territory explorer.
+
+Temple explorer.
+
+Sacred places explorer.
+
+Attraction explorer.
+
+Video gallery.
+
+Global map explorer.
+
+Flight search.
+
+Train search.
+
+Bus search.
+
+Ferry and cruise search.
+
+Taxi and transfer search.
+
+Car rental search.
+
+Hotel search.
+
+Restaurant discovery.
+
+Activities and experiences.
+
+Trip itinerary.
+
+Trip details.
+
+Booking management.
+
+Payment summary.
+
+Travel wallet.
+
+Expense tracker.
+
+Group travel.
+
+Travel partner discovery.
+
+Digital travel passport.
+
+Travel journal.
+
+Travel documents.
+
+Emergency assistance.
+
+Notifications.
+
+Customer support.
+
+User profile.
+
+Settings.
+
+Admin dashboard.
+
+Every page must have real navigation and functional interactions.
+
+Do not create decorative buttons that do nothing.
+
+B. Premium UI/UX
+
+Use a premium design inspired by the interaction quality of modern iOS applications.
+
+Do not copy proprietary Apple assets or interfaces.
+
+Design requirements:
+
+Clean layouts.
+
+Modern typography.
+
+Consistent spacing.
+
+Rounded cards.
+
+Refined icons.
+
+Smooth transitions.
+
+Subtle animations.
+
+Responsive layouts.
+
+Mobile-first design.
+
+Accessible contrast.
+
+Keyboard accessibility.
+
+Loading skeletons.
+
+Empty states.
+
+Error states.
+
+Modal navigation.
+
+Smooth scrolling.
+
+Dark mode.
+
+Light mode.
+
+Reduced-motion support.
+
+Consistent buttons and form controls.
+
+Create a unified design token system.
+
+Preserve existing branding and logos.
+
+4. AI TRAVEL INTELLIGENCE
+
+Create an AI-powered travel planning engine.
+
+Use Gemini as the primary AI orchestration provider.
+
+If other providers are already configured and authorized, support Groq and OpenRouter as optional additional providers.
+
+Do not expose any provider API key in frontend code.
+
+A. AI trip planner
+
+Collect:
+
+Starting location.
+
+Destination.
+
+Travel dates.
+
+Number of days.
+
+Number of travelers.
+
+Adults and children.
+
+Budget.
+
+Preferred transportation.
+
+Accommodation preference.
+
+Food preferences.
+
+Interests.
+
+Travel style.
+
+Accessibility requirements.
+
+Generate:
+
+Complete trip plan.
+
+Day-by-day itinerary.
+
+Transportation suggestions.
+
+Accommodation recommendations.
+
+Attractions.
+
+Restaurants.
+
+Estimated expenses.
+
+Travel time.
+
+Route information.
+
+Weather information where available.
+
+Important travel advice.
+
+B. AI budget optimizer
+
+Allow users to enter a budget.
+
+Example: ₹20,000.
+
+Generate a realistic trip within the specified budget.
+
+Break down:
+
+Transportation.
+
+Hotels.
+
+Food.
+
+Activities.
+
+Local travel.
+
+Other expenses.
+
+Offer cheaper alternatives.
+
+Do not invent supplier fares or hotel prices.
+
+Clearly distinguish estimated costs from confirmed live prices.
+
+C. Advanced AI capabilities
+
+Implement:
+
+Multi-city trip planning.
+
+International trip planning.
+
+Group trip planning.
+
+Weekend getaway generator.
+
+Hidden destination recommendations.
+
+Seasonal travel recommendations.
+
+Family trip planner.
+
+Solo travel planner.
+
+Adventure trip planner.
+
+Religious pilgrimage planner.
+
+Honeymoon planner.
+
+Business travel planner.
+
+Last-minute trip suggestions.
+
+Alternative route generator.
+
+Itinerary regeneration.
+
+Travel cost comparison.
+
+D. Live Trip Copilot
+
+Create an AI assistant that supports users throughout their journey.
+
+It should:
+
+Answer travel questions.
+
+Explain itinerary details.
+
+Find nearby places.
+
+Suggest alternative activities.
+
+Help users respond to delays.
+
+Suggest alternative transport when available.
+
+Explain local travel information.
+
+Help manage daily plans.
+
+Answer questions using the user's authorized trip context.
+
+Only use live provider information when an actual integration is available.
+
+5. MULTIMODAL AI ASSISTANT
+
+Create a conversational AI interface supporting:
+
+Text input.
+
+Voice input.
+
+Voice responses.
+
+Speech-to-text.
+
+Text-to-speech.
+
+Multilingual communication.
+
+Destination questions.
+
+Trip planning.
+
+Travel assistance.
+
+Context-aware responses.
+
+Support Indian languages and major international languages.
+
+Use supported Gemini capabilities and appropriate speech services.
+
+Do not claim voice or live conversation is working until the relevant integration has been tested.
+
+6. GLOBAL DESTINATION EXPLORER
+
+Create a global destination database.
+
+Support all countries and territories using a maintained ISO 3166-1 dataset.
+
+Include:
+
+Country name.
+
+Country code.
+
+Flag.
+
+Capital.
+
+Continent.
+
+Region.
+
+Languages where available.
+
+Currency code.
+
+Time zones where available.
+
+Allow users to browse:
+
+Asia.
+
+Europe.
+
+Africa.
+
+North America.
+
+South America.
+
+Oceania.
+
+Support search for any valid:
+
+Country.
+
+City.
+
+Town.
+
+Village.
+
+Island.
+
+Beach.
+
+Mountain.
+
+National park.
+
+Tourist attraction.
+
+Religious destination.
+
+Historical location.
+
+Do not restrict search to a manually maintained list.
+
+Use Google Places API (New) for dynamic location discovery.
+
+Store canonical destination identities and source information.
+
+7. INDIA TEMPLE AND HERITAGE EXPLORER
+
+Include all 28 Indian states and 8 Union Territories.
+
+Create a comprehensive catalogue of:
+
+Hindu temples.
+
+Pilgrimage sites.
+
+Buddhist monasteries.
+
+Jain heritage sites.
+
+Sikh gurdwaras.
+
+Other important religious and cultural heritage locations.
+
+Correctly distinguish religious categories.
+
+Do not label Buddhist, Jain or Sikh sites as Hindu temples.
+
+Include important verified destinations from every Indian state and Union Territory.
+
+For example:
+
+Andhra Pradesh:
+
+Tirumala Venkateswara Temple.
+
+Srisailam Mallikarjuna Temple.
+
+Kanaka Durga Temple.
+
+Srikalahasti Temple.
+
+Simhachalam Temple.
+
+Annavaram Temple.
+
+Ahobilam.
+
+Tamil Nadu:
+
+Meenakshi Amman Temple.
+
+Brihadeeswarar Temple.
+
+Ramanathaswamy Temple.
+
+Ranganathaswamy Temple.
+
+Telangana:
+
+Yadadri Temple.
+
+Bhadrachalam Temple.
+
+Ramappa Temple.
+
+Thousand Pillar Temple.
+
+Karnataka:
+
+Virupaksha Temple.
+
+Chamundeshwari Temple.
+
+Udupi Krishna Temple.
+
+Murudeshwar Temple.
+
+Kerala:
+
+Sabarimala.
+
+Guruvayur.
+
+Padmanabhaswamy Temple.
+
+Odisha:
+
+Jagannath Temple.
+
+Lingaraj Temple.
+
+Konark Sun Temple.
+
+Uttar Pradesh:
+
+Kashi Vishwanath.
+
+Ram Mandir.
+
+Banke Bihari Temple.
+
+Uttarakhand:
+
+Kedarnath.
+
+Badrinath.
+
+Gangotri.
+
+Yamunotri.
+
+Also include verified major destinations in every other state and Union Territory.
+
+Use official tourism boards, temple administration websites, Archaeological Survey of India and UNESCO as sources.
+
+Never invent historical information, opening hours, darshan timings or official links.
+
+Temple details
+
+Every record should contain:
+
+Name.
+
+Alternative names.
+
+State.
+
+District.
+
+City.
+
+Address.
+
+Coordinates.
+
+Google Place ID where available.
+
+Deity or heritage category.
+
+Introduction.
+
+History.
+
+Architecture.
+
+Festivals.
+
+Visitor information where verified.
+
+Official website.
+
+Source references.
+
+Nearby attractions.
+
+Map.
+
+Videos.
+
+8. AUTOMATIC DESTINATION VIDEO DISCOVERY
+
+Integrate YouTube Data API v3.
+
+Documentation:
+https://developers.google.com/youtube/v3/docs
+
+Automatically generate searches for:
+
+Every temple.
+
+Every tourist attraction.
+
+Every country.
+
+Every city.
+
+Every major destination.
+
+Every pilgrimage location.
+
+Video categories:
+
+Destination overview.
+
+History.
+
+Architecture.
+
+Travel guide.
+
+Complete tour.
+
+Festivals.
+
+Food and culture.
+
+Adventure.
+
+Nearby attractions.
+
+Travel tips.
+
+Implement:
+
+Backend video search.
+
+Actual video IDs.
+
+Video metadata.
+
+Thumbnails.
+
+Channel information.
+
+Embeddability checks where supported.
+
+Duplicate filtering.
+
+Relevance filtering.
+
+Database storage.
+
+Search caching.
+
+Background discovery.
+
+API quota controls.
+
+Scheduled refresh.
+
+Use the existing YOUTUBE_API_KEY secret if configured.
+
+Never expose the API key.
+
+Provide:
+
+Featured video.
+
+Related videos.
+
+Category filters.
+
+Language filters.
+
+Embedded player.
+
+Original YouTube link.
+
+Close button.
+
+Exit player.
+
+Back navigation.
+
+When videos are unavailable, display a truthful message and an appropriate destination-specific YouTube search link.
+
+Never fabricate videos.
+
+Respect YouTube API policies, embedding restrictions and content rights.
+
+9. GOOGLE MAPS AND LOCATION SERVICES
+
+Integrate the appropriate Google Maps Platform services:
+
+Maps JavaScript API:
+https://developers.google.com/maps/documentation/javascript
+
+Places API (New):
+https://developers.google.com/maps/documentation/places/web-service
+
+Routes API:
+https://developers.google.com/maps/documentation/routes
+
+Geocoding API:
+https://developers.google.com/maps/documentation/geocoding
+
+Maps Embed API:
+https://developers.google.com/maps/documentation/embed
+
+Implement:
+
+Interactive maps.
+
+Place autocomplete.
+
+Destination resolution.
+
+Place search.
+
+Nearby search.
+
+Geocoding.
+
+Route calculation.
+
+Walking directions.
+
+Driving directions.
+
+Supported transit directions.
+
+Multi-stop journeys.
+
+Distance.
+
+Estimated duration.
+
+Saved locations.
+
+Map markers.
+
+Map and list views.
+
+Satellite and terrain views where supported.
+
+Use verified coordinates and Place IDs.
+
+Never invent map locations, routes or ETAs.
+
+Use appropriate server-side restrictions and browser key restrictions.
+
+10. COMPLETE TRANSPORTATION SYSTEM
+
+Create transport discovery and booking modules for:
+
+Flights
+
+Airport search.
+
+One-way flights.
+
+Round-trip flights.
+
+Multi-city flights.
+
+Passenger selection.
+
+Cabin class.
+
+Airline information.
+
+Fare comparison.
+
+Baggage details.
+
+Booking management.
+
+Cancellation information.
+
+Flight status where supported.
+
+Trains
+
+Station search.
+
+Train discovery.
+
+Departure and arrival information.
+
+Seat availability where authorized.
+
+Fare information.
+
+Booking links or authorized booking integration.
+
+PNR information where supported.
+
+For Indian railway bookings, use an authorized IRCTC integration or partner.
+
+Do not claim IRCTC TIES provides ticket booking authorization.
+
+Buses
+
+City-to-city search.
+
+Operator information.
+
+Departure and arrival.
+
+Seat information.
+
+Fare comparison.
+
+Booking integration.
+
+Ferries and cruises
+
+Route search.
+
+Departure schedules.
+
+Operator details.
+
+Ticket information.
+
+Booking integration.
+
+Other transportation
+
+Taxi booking.
+
+Airport transfers.
+
+Car rental.
+
+Self-drive vehicles.
+
+Metro information.
+
+Local transport discovery.
+
+Multi-modal journey planner
+
+Support combinations such as:
+
+Flight + taxi.
+
+Train + taxi.
+
+Bus + ferry.
+
+Flight + train.
+
+Train + bus.
+
+Multiple supported transport segments.
+
+Compare price, duration, convenience and available transfers.
+
+Use real provider inventory wherever available.
+
+Never fake availability or booking confirmation.
+
+11. HOTEL, RESTAURANT AND EXPERIENCE DISCOVERY
+
+Implement:
+
+Hotels
+
+Hotels.
+
+Resorts.
+
+Hostels.
+
+Homestays.
+
+Vacation rentals.
+
+Room types.
+
+Amenities.
+
+Ratings.
+
+Price comparison.
+
+Availability.
+
+Reservation management.
+
+Restaurants
+
+Nearby restaurants.
+
+Local food discovery.
+
+Cuisine filters.
+
+Dietary preferences.
+
+Price categories.
+
+Ratings.
+
+Directions.
+
+Reservation links where available.
+
+Activities
+
+Adventure sports.
+
+Guided tours.
+
+Museums.
+
+Attractions.
+
+Theme parks.
+
+Local experiences.
+
+Cultural activities.
+
+Religious tours.
+
+Attraction tickets.
+
+Do not fabricate ratings, prices, availability or reviews.
+
+12. SMART TRAVEL WALLET AND EXPENSES
+
+Create a travel finance module.
+
+Features:
+
+Trip budget.
+
+Expense tracker.
+
+Daily spending.
+
+Group expense splitting.
+
+Payment history.
+
+Refund tracking.
+
+Invoices.
+
+Downloadable receipts.
+
+Expense categories.
+
+Budget alerts.
+
+Spending summaries.
+
+Cost reports.
+
+Use INR as the standard display currency.
+
+Remove unnecessary manual currency selection from the interface.
+
+Use a reliable exchange-rate provider for international estimates.
+
+Display conversion timestamps.
+
+Preserve the supplier's original currency at checkout.
+
+Never invent exchange rates.
+
+13. PAYMENT SYSTEM
+
+Integrate Razorpay or another authorized payment provider when configured.
+
+Implement:
+
+Server-created payment orders.
+
+Payment initiation.
+
+Payment signature verification.
+
+Secure webhooks.
+
+Idempotency.
+
+Transaction records.
+
+Refund handling.
+
+Payment history.
+
+Failure handling.
+
+Booking-payment relationship.
+
+Use payment states:
+
+PENDING.
+
+AUTHORIZED.
+
+PAID.
+
+FAILED.
+
+REFUNDED.
+
+CANCELLED.
+
+Never trust a frontend success message as proof of payment.
+
+Never store card numbers or CVV values.
+
+Never confirm a supplier booking until the actual supplier and payment states have been verified.
+
+14. TRAVEL DOCUMENT MANAGEMENT
+
+Create a secure travel document organizer.
+
+Support:
+
+Passport information.
+
+Visa information.
+
+Boarding passes.
+
+Flight tickets.
+
+Train tickets.
+
+Bus tickets.
+
+Hotel confirmations.
+
+Travel insurance.
+
+Itinerary documents.
+
+Emergency contacts.
+
+Document reminders.
+
+PDF export.
+
+Use private storage.
+
+Use short-lived signed download URLs.
+
+Enforce user ownership and document access permissions.
+
+Do not expose uploaded documents publicly.
+
+15. TRAVEL SAFETY AND EMERGENCY CENTER
+
+Implement:
+
+Emergency SOS interface.
+
+Trusted emergency contacts.
+
+Location sharing with consent.
+
+Nearby hospitals.
+
+Nearby police stations.
+
+Local emergency numbers.
+
+Embassy and consulate information.
+
+Travel advisories.
+
+Weather alerts.
+
+Severe weather information.
+
+Safety recommendations.
+
+Solo traveler check-ins.
+
+Lost passport guidance.
+
+Travel insurance information.
+
+Use verified information from official sources.
+
+Do not automatically contact emergency services or share location without explicit user consent.
+
+16. SOCIAL AND GROUP TRAVEL
+
+Create:
+
+Group trips.
+
+Collaborative itinerary editing.
+
+Invite members.
+
+Travel partner discovery.
+
+Group voting.
+
+Shared destinations.
+
+Expense splitting.
+
+Trip sharing.
+
+Travel communities.
+
+Destination reviews.
+
+Photo sharing.
+
+Travel stories.
+
+Travel blogs.
+
+Saved creators.
+
+Add reporting, blocking, moderation and privacy controls.
+
+Allow private trips and private groups.
+
+Do not expose users' personal travel information without authorization.
+
+17. DIGITAL TRAVEL PASSPORT AND JOURNAL
+
+Create a personal travel memory system.
+
+Include:
+
+Completed trip history.
+
+Visited countries.
+
+Visited cities.
+
+Digital destination stamps.
+
+Personal travel timeline.
+
+Photo memories.
+
+Travel journal.
+
+Favorite destinations.
+
+Travel statistics.
+
+Total trips.
+
+Countries visited.
+
+Saved itineraries.
+
+Shareable travel summaries.
+
+Allow users to control whether their memories are private or public.
+
+18. SMART NOTIFICATION SYSTEM
+
+Implement notifications for:
+
+Booking confirmations.
+
+Flight changes.
+
+Train updates.
+
+Bus updates.
+
+Hotel check-in.
+
+Payment updates.
+
+Refund updates.
+
+Weather alerts.
+
+Price changes.
+
+Travel reminders.
+
+Document expiry.
+
+Itinerary changes.
+
+Group invitations.
+
+Use supported email, push and in-app notification providers.
+
+Implement notification preferences.
+
+Do not claim real-time alerts unless the provider supports the required data.
+
+19. AI CAMERA TRAVEL DISCOVERY
+
+Create an optional image-based discovery feature.
+
+Allow users to upload or capture an image of a landmark.
+
+Use an appropriate Gemini vision capability to:
+
+Identify likely landmarks.
+
+Explain their history.
+
+Suggest nearby attractions.
+
+Find related travel guides.
+
+Display map information.
+
+Clearly communicate when image recognition is uncertain.
+
+Do not claim an identification is verified unless supported by reliable evidence.
+
+Securely process and store images only with appropriate consent.
+
+20. ADMIN DASHBOARD
+
+Create a secure admin interface.
+
+Modules:
+
+Dashboard analytics.
+
+User management.
+
+Role management.
+
+Destination management.
+
+Temple management.
+
+Attraction management.
+
+Country data management.
+
+Video management.
+
+Booking management.
+
+Payment management.
+
+Refund management.
+
+Supplier management.
+
+API monitoring.
+
+API quota usage.
+
+Content verification.
+
+User reports.
+
+Support tickets.
+
+Reviews and moderation.
+
+Security audit logs.
+
+Database health.
+
+Background job monitoring.
+
+Enforce backend admin permissions.
+
+Never rely only on hiding admin screens in the frontend.
+
+21. DATABASE ARCHITECTURE
+
+First identify the existing database.
+
+Do not blindly create a new database.
+
+Prefer upgrading the existing database if it is suitable.
+
+If the database is unsuitable, explain why and propose a migration plan before changing it.
+
+Design a properly normalized, scalable database.
+
+The following is a logical data model. Adapt it to the actual provider and existing schema.
+
+User and authentication data
+
+users
+
+user_profiles
+
+user_preferences
+
+user_sessions
+
+user_roles
+
+user_permissions
+
+emergency_contacts
+
+notification_preferences
+
+Destination data
+
+countries
+
+continents
+
+indian_states
+
+union_territories
+
+districts
+
+cities
+
+destinations
+
+destination_aliases
+
+destination_categories
+
+destination_sources
+
+temples
+
+sacred_places
+
+attractions
+
+pilgrimage_circuits
+
+Media data
+
+destination_images
+
+destination_videos
+
+video_categories
+
+video_sources
+
+video_search_cache
+
+media_verification_logs
+
+Trip data
+
+trips
+
+trip_members
+
+itineraries
+
+itinerary_days
+
+itinerary_activities
+
+trip_transport_segments
+
+saved_destinations
+
+Booking data
+
+bookings
+
+booking_segments
+
+booking_providers
+
+booking_status_history
+
+supplier_responses
+
+Finance data
+
+payments
+
+refunds
+
+transactions
+
+expenses
+
+expense_splits
+
+exchange_rates
+
+invoices
+
+Accommodation and activities
+
+hotels
+
+hotel_rooms
+
+hotel_amenities
+
+restaurants
+
+activities
+
+activity_bookings
+
+Documents and safety
+
+travel_documents
+
+document_permissions
+
+safety_alerts
+
+emergency_resources
+
+location_sharing_sessions
+
+Community
+
+travel_groups
+
+group_members
+
+reviews
+
+ratings
+
+travel_posts
+
+travel_comments
+
+reports
+
+saved_posts
+
+Notifications and support
+
+notifications
+
+notification_deliveries
+
+support_tickets
+
+support_messages
+
+Administration and system
+
+audit_logs
+
+api_provider_status
+
+api_usage_logs
+
+content_sources
+
+content_verification_logs
+
+background_jobs
+
+application_settings
+
+Implement appropriate:
+
+Primary keys.
+
+Foreign keys.
+
+Unique constraints.
+
+Indexes.
+
+Database transactions.
+
+Pagination.
+
+Timestamps.
+
+Data validation.
+
+Referential integrity.
+
+Soft deletion where appropriate.
+
+User ownership checks.
+
+Use UTC timestamps internally.
+
+Do not duplicate data unnecessarily.
+
+Do not store sensitive information without a clear requirement.
+
+22. BACKEND ARCHITECTURE
+
+Create a modular backend using the existing server runtime.
+
+Separate business logic from routes and UI components.
+
+Suggested modules:
+
+authService
+
+userService
+
+profileService
+
+aiTravelService
+
+itineraryService
+
+budgetService
+
+destinationService
+
+countryService
+
+templeService
+
+attractionService
+
+youtubeVideoService
+
+mapsService
+
+flightService
+
+trainService
+
+busService
+
+ferryService
+
+hotelService
+
+restaurantService
+
+activityService
+
+bookingService
+
+paymentService
+
+expenseService
+
+documentService
+
+safetyService
+
+notificationService
+
+groupTravelService
+
+socialService
+
+adminService
+
+analyticsService
+
+Suggested API routes:
+
+Authentication:
+
+/api/auth
+
+/api/users
+
+/api/profiles
+
+AI:
+
+/api/ai/chat
+
+/api/ai/plan-trip
+
+/api/ai/optimize-budget
+
+/api/ai/modify-itinerary
+
+/api/ai/discover-destination
+
+/api/ai/identify-landmark
+
+Destinations:
+
+/api/countries
+
+/api/india/states
+
+/api/india/temples
+
+/api/destinations
+
+/api/attractions
+
+/api/destinations/search
+
+Videos:
+
+/api/videos/search
+
+/api/videos/discover
+
+/api/videos/destination
+
+Maps:
+
+/api/maps/search
+
+/api/maps/places
+
+/api/maps/routes
+
+/api/maps/nearby
+
+Transportation:
+
+/api/flights
+
+/api/trains
+
+/api/buses
+
+/api/ferries
+
+/api/transfers
+
+/api/car-rentals
+
+Accommodation:
+
+/api/hotels
+
+/api/restaurants
+
+/api/activities
+
+Trips:
+
+/api/trips
+
+/api/itineraries
+
+/api/trip-members
+
+Bookings and payments:
+
+/api/bookings
+
+/api/payments
+
+/api/refunds
+
+/api/webhooks
+
+Travel management:
+
+/api/expenses
+
+/api/documents
+
+/api/safety
+
+/api/notifications
+
+/api/groups
+
+/api/reviews
+
+/api/support
+
+Administration:
+
+/api/admin
+
+/api/admin/users
+
+/api/admin/bookings
+
+/api/admin/content
+
+/api/admin/analytics
+
+/api/admin/system-health
+
+Use proper authentication, validation, rate limiting and authorization.
+
+Do not expose internal server errors or secret information.
+
+23. API INTEGRATION ARCHITECTURE
+
+Inspect all existing API integrations before adding anything.
+
+Build a central provider integration layer.
+
+Potential integrations:
+
+AI
+
+Google Gemini API.
+
+Groq API.
+
+OpenRouter API.
+
+Gemini should be the primary AI orchestration provider.
+
+Groq and OpenRouter should be optional providers or fallback routes when configured and suitable.
+
+Use server-side credentials.
+
+Implement provider timeouts, error handling, usage tracking and fallback rules.
+
+Do not send private user data to another provider without appropriate privacy controls.
+
+Maps
+
+Google Maps JavaScript API.
+
+Places API (New).
+
+Routes API.
+
+Geocoding API.
+
+Maps Embed API.
+
+Destination media
+
+YouTube Data API v3.
+
+Wikimedia Commons APIs where permitted.
+
+Travel suppliers
+
+Design provider adapters for authorized services such as:
+
+Amadeus.
+
+Duffel.
+
+Booking.com.
+
+Expedia.
+
+Trip.com.
+
+Skyscanner.
+
+Authorized Indian railway booking partners.
+
+Bus and ferry suppliers.
+
+Only integrate providers for which the required account, API access, credentials and permissions exist.
+
+Do not assume all services offer unrestricted booking APIs.
+
+Payments
+
+Razorpay.
+
+Other authorized payment gateways if required.
+
+Currency
+
+A reliable exchange-rate API.
+
+Notifications
+
+Firebase Cloud Messaging or another supported push provider.
+
+Email provider.
+
+In-app notifications.
+
+Weather
+
+A verified weather API.
+
+Authentication
+
+Existing trusted authentication provider.
+
+Firebase Authentication if appropriate and already configured or approved.
+
+API integration rules
+
+For every provider:
+
+Check whether credentials exist.
+
+Verify the provider's API permissions.
+
+Implement server-side calls where required.
+
+Validate responses.
+
+Apply timeouts.
+
+Apply caching where permitted.
+
+Monitor quota usage.
+
+Handle provider failures.
+
+Avoid duplicate requests.
+
+Display clear configuration errors.
+
+Never invent API responses.
+
+Never claim an API is connected without testing it.
+
+24. DATABASE AND APPLICATION SECURITY
+
+Security is mandatory.
+
+Implement:
+
+Authentication
+
+Secure registration.
+
+Login.
+
+Logout.
+
+Email verification.
+
+Password reset.
+
+Session expiry.
+
+Session renewal.
+
+Optional MFA.
+
+Authorization
+
+USER.
+
+ADMIN.
+
+SUPPORT.
+
+CONTENT_MANAGER.
+
+Implement backend permission checks.
+
+Users must only access their own private data unless explicitly authorized.
+
+API protection
+
+Input validation.
+
+Output validation.
+
+Rate limiting.
+
+CORS configuration.
+
+CSRF protection where applicable.
+
+Secure HTTP headers.
+
+SQL injection protection.
+
+XSS protection.
+
+Safe iframe allowlists.
+
+Upload validation.
+
+Request size limits.
+
+Timeouts.
+
+Secrets management
+
+Use Google AI Studio's server-side secret configuration or the appropriate deployment secret manager.
+
+Potential secret names:
+
+GEMINI_API_KEY
+
+GROQ_API_KEY
+
+OPENROUTER_API_KEY
+
+YOUTUBE_API_KEY
+
+GOOGLE_MAPS_API_KEY
+
+GOOGLE_MAPS_SERVER_API_KEY
+
+DATABASE_URL
+
+RAZORPAY_KEY_ID
+
+RAZORPAY_KEY_SECRET
+
+WEATHER_API_KEY
+
+EMAIL_PROVIDER_API_KEY
+
+Only use the names required by the actual integrations.
+
+Never hardcode API keys.
+
+Never expose server secrets to the frontend.
+
+Never print secrets in logs.
+
+Do not invent credentials.
+
+Database security
+
+Apply the correct security model for the actual database.
+
+For PostgreSQL, use appropriate role permissions and row-level security where suitable.
+
+For Firebase, use restrictive Firestore and Storage security rules.
+
+For Supabase, use Row Level Security policies.
+
+For MongoDB or other providers, implement appropriate authentication and access policies.
+
+Do not create permissive rules that expose all records.
+
+Privacy
+
+Collect only necessary data.
+
+Protect personal information.
+
+Secure travel documents.
+
+Provide account deletion.
+
+Provide data export where appropriate.
+
+Use consent-based location sharing.
+
+Avoid logging sensitive information.
+
+25. PERFORMANCE AND SCALABILITY
+
+Optimize:
+
+Frontend bundle size.
+
+Lazy loading.
+
+Image loading.
+
+Video thumbnails.
+
+API caching.
+
+Database queries.
+
+Search.
+
+Pagination.
+
+Background tasks.
+
+Rate limiting.
+
+Connection pooling where appropriate.
+
+Error recovery.
+
+Loading performance.
+
+Use Redis only if it is useful and can be properly configured.
+
+Do not introduce unnecessary infrastructure.
+
+Prepare the architecture for future growth without pretending the application is already operating at production scale.
+
+26. BACKUP AND DATABASE MIGRATION
+
+Before database changes:
+
+Inspect the current schema.
+
+Identify existing records.
+
+Create a backup plan.
+
+Prepare a migration plan.
+
+Preserve user data.
+
+Add new structures safely.
+
+Validate migrations.
+
+Provide rollback instructions.
+
+Never drop tables or delete user records without my explicit approval.
+
+Do not replace the current database without a documented reason and approved migration.
+
+27. TESTING AND QUALITY ASSURANCE
+
+Create automated tests for:
+
+Authentication.
+
+User authorization.
+
+Database operations.
+
+Trip creation.
+
+Itinerary generation.
+
+Budget calculation.
+
+Destination search.
+
+Temple search.
+
+Video discovery.
+
+Map resolution.
+
+Booking workflows.
+
+Payment verification.
+
+Expense splitting.
+
+Document permissions.
+
+Notification delivery.
+
+Admin authorization.
+
+Test:
+
+Missing API keys.
+
+Invalid API responses.
+
+API quota exhaustion.
+
+Database outage.
+
+Network failure.
+
+Expired sessions.
+
+Unauthorized access.
+
+Cross-user data access.
+
+Duplicate bookings.
+
+Payment webhook replay.
+
+Invalid uploads.
+
+Mobile responsiveness.
+
+Test existing functionality after every major upgrade.
+
+Do not mark a test as passed unless it was actually executed.
+
+28. DEVELOPMENT AND DEPLOYMENT
+
+Preserve the existing Google AI Studio project.
+
+Prepare:
+
+Development configuration.
+
+Production configuration.
+
+Environment variable documentation.
+
+Database migrations.
+
+Database backup instructions.
+
+API setup instructions.
+
+Deployment instructions.
+
+Health checks.
+
+Logging.
+
+Monitoring.
+
+Use Cloud Run or the existing appropriate deployment platform if supported by the current project.
+
+Keep frontend and backend secrets separated.
+
+Prepare GitHub integration and maintain a clear project structure.
+
+Do not deploy or change production infrastructure without authorization.
+
+29. IMPLEMENTATION STRATEGY
+
+Implement in controlled phases.
+
+PHASE 1:
+Inspect existing architecture, database, security and integrations.
+
+PHASE 2:
+Upgrade database structure, authentication and authorization.
+
+PHASE 3:
+Build the global destination system, Indian temple explorer and Maps integration.
+
+PHASE 4:
+Build AI trip planning, budget optimization and Live Trip Copilot.
+
+PHASE 5:
+Build transportation, hotels, restaurants and activities.
+
+PHASE 6:
+Build YouTube video discovery and destination media.
+
+PHASE 7:
+Build wallet, expenses, payment and booking management.
+
+PHASE 8:
+Build travel documents, emergency assistance and notifications.
+
+PHASE 9:
+Build group travel, social features and digital travel passport.
+
+PHASE 10:
+Build admin dashboard, analytics and system monitoring.
+
+PHASE 11:
+Perform security testing, integration testing, performance optimization and responsive design testing.
+
+Complete and validate each phase before proceeding to the next.
+
+Do not attempt a risky, uncontrolled rewrite of the entire application.
+
+30. FINAL COMPLETION REPORT
+
+After implementation, provide a detailed report showing:
+
+Existing features preserved.
+
+New frontend features implemented.
+
+Backend modules implemented.
+
+Database provider detected.
+
+Database schema changes.
+
+Database migration status.
+
+Authentication status.
+
+Security improvements.
+
+AI providers connected.
+
+Maps integration status.
+
+YouTube integration status.
+
+Transport provider status.
+
+Booking integration status.
+
+Payment integration status.
+
+Notification integration status.
+
+Countries and destinations actually supported.
+
+Number of verified temple records.
+
+Automated test results.
+
+Mobile responsiveness.
+
+Performance improvements.
+
+Missing API credentials.
+
+Features awaiting external provider authorization.
+
+Remaining bugs.
+
+Required manual actions.
+
+For every integration, use one of these statuses:
+
+IMPLEMENTED AND TESTED.
+
+IMPLEMENTED BUT NOT CONFIGURED.
+
+PARTIALLY IMPLEMENTED.
+
+MOCK DATA ONLY.
+
+NOT IMPLEMENTED.
+
+BLOCKED BY PROVIDER ACCESS.
+
+Never present mock data as real information.
+
+Never report an untested integration as successful.
+
+FINAL PRODUCT REQUIREMENT
+
+Transform the existing TripMate AI into a premium, intelligent, global travel super app.
+
+It must combine:
+
+AI travel intelligence + global destinations + Indian temples + transportation + accommodation + activities + maps + videos + booking management + payments + travel wallet + emergency assistance + travel documents + group travel + social features + digital travel memories + secure database + professional administration.
+
+Prioritize real functionality, reliable data, secure architecture, excellent user experience and maintainable code.
+
+Begin by inspecting the existing project and presenting the architecture and implementation plan.
+
+Then implement the upgrades phase by phase while preserving existing data and working features.
+
+Do not stop after producing a plan: after the inspection and approval of any risky changes, proceed with implementation in controlled stages.

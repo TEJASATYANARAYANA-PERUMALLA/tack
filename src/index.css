@@ -1,0 +1,144 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-navy-950: #061326;
+  --color-navy-900: #0b1f3a;
+  --color-navy-800: #132d52;
+  --color-navy-700: #1c3f6e;
+  --color-brand-600: #1d4ed8;
+  --color-brand-700: #1e40af;
+  --color-brand-50: #eff6ff;
+  --color-canvas: #ffffff;
+  --color-surface: #f7f9fc;
+  --color-surface-muted: #f1f5f9;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #0b1f3a;
+    background-color: #ffffff;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Smooth reduced motion respect */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Subtle custom focus rings */
+:focus-visible {
+  outline: 2px solid #1d4ed8;
+  outline-offset: 2px;
+}
+
+/* Hide scrollbars cleanly where used on horizontal nav/carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* YatraSaathi AI 3D Animated Logo Keyframes */
+@keyframes ys-orbit-spin {
+  0% {
+    transform: rotateX(68deg) rotateZ(-24deg) rotate(0deg);
+  }
+  100% {
+    transform: rotateX(68deg) rotateZ(-24deg) rotate(360deg);
+  }
+}
+
+@keyframes ys-orbit-counter {
+  0% {
+    transform: rotateX(74deg) rotateZ(22deg) rotate(360deg);
+  }
+  100% {
+    transform: rotateX(74deg) rotateZ(22deg) rotate(0deg);
+  }
+}
+
+@keyframes ys-core-float {
+  0%, 100% {
+    transform: translateZ(10px) translateY(0px) rotateY(-8deg) rotateX(6deg);
+  }
+  50% {
+    transform: translateZ(16px) translateY(-1.8px) rotateY(10deg) rotateX(-5deg);
+  }
+}
+
+@keyframes ys-sheen-sweep {
+  0% {
+    transform: translateX(-140%) skewX(-22deg);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.45;
+  }
+  45% {
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(220%) skewX(-22deg);
+    opacity: 0;
+  }
+}
+
+@keyframes ys-beacon-pulse {
+  0%, 100% {
+    opacity: 0.72;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.18);
+  }
+}
+
+.ys-logo-orbit-1 {
+  animation: ys-orbit-spin 8.5s linear infinite;
+}
+
+.ys-logo-orbit-2 {
+  animation: ys-orbit-counter 12.5s linear infinite;
+}
+
+.ys-logo-core-float {
+  animation: ys-core-float 5.2s ease-in-out infinite;
+}
+
+.ys-logo-sheen {
+  animation: ys-sheen-sweep 6.4s ease-in-out infinite;
+}
+
+.ys-logo-pulse {
+  animation: ys-beacon-pulse 3.2s ease-in-out infinite;
+}
+

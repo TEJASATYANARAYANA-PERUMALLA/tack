@@ -1,0 +1,6 @@
+{
+  "name": "TripMate AI",
+  "description": "TripMate AI — Your Intelligent Travel Companion. Multi-modal travel planning, budget-based itineraries, transport search, hotels, and group expense management.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
